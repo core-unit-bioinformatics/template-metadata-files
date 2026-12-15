@@ -4,7 +4,7 @@ version = "2.2.0"
 
 [cubi.metadata.update]
 ask = ["README.md", "pyproject.toml"]
-exclude = [".git"]
+exclude = [".git", "tomls", "envs"]
 
 [cubi.metadata.naming.workflow.system]
 smk="snakemake"
